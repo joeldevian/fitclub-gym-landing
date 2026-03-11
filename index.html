@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FITCLUB | Forja tu mejor versión</title>
+  <meta name="description" content="El gimnasio más completo de Ayacucho.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e8001c' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M13 2L3 14h9l-1 8 10-12h-9l1-8z'/></svg>">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="grain-overlay"></div>
+
+  <!-- 01. NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#" class="nav-logo font-bebas">FITCLUB<i data-lucide="zap"></i></a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#membresias">Membresías</a></li>
+        <li><a href="#entrenadores">Entrenadores</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#membresias" class="btn btn-primary nav-cta ripple-fx">Únete ahora</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn"><i data-lucide="menu"></i></button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul class="mobile-drawer-links">
+      <li><a href="#inicio" style="transition-delay: 0.1s">INICIO</a></li>
+      <li><a href="#servicios" style="transition-delay: 0.2s">SERVICIOS</a></li>
+      <li><a href="#membresias" style="transition-delay: 0.3s">MEMBRESÍAS</a></li>
+      <li><a href="#entrenadores" style="transition-delay: 0.4s">ENTRENADORES</a></li>
+      <li><a href="#horarios" style="transition-delay: 0.5s">HORARIOS</a></li>
+      <li><a href="#contacto" style="transition-delay: 0.6s">CONTACTO</a></li>
+      <li><a href="#membresias" class="btn btn-primary ripple-fx" style="transition-delay:0.7s">Únete ahora</a></li>
+    </ul>
+  </div>
+
+  <!-- 02. HERO -->
+  <header class="hero" id="inicio">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge font-mono">⚡ GYM #1 EN AYACUCHO</span>
+        <h1 class="font-bebas">
+          <span class="line">FORJA TU</span>
+          <span class="line"><span class="text-accent">MEJOR</span> VERSIÓN.</span>
+        </h1>
+        <p class="hero-subtitle font-outfit">El gimnasio más completo de Ayacucho. Equipos de última generación, entrenadores certificados y la comunidad que te va a hacer llegar a tu meta.</p>
+        <div class="hero-buttons">
+          <a href="#membresias" class="btn btn-primary ripple-fx">Empieza hoy gratis →</a>
+          <a href="#membresias" class="btn btn-secondary">Ver membresías</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat-item">
+            <span class="hero-stat-num font-bebas">500+</span>
+            <span class="hero-stat-label font-mono">Miembros activos</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-num font-bebas">8+</span>
+            <span class="hero-stat-label font-mono">Entrenadores certificados</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-num font-bebas">6am–10pm</span>
+            <span class="hero-stat-label font-mono">Todos los días</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span class="scroll-text font-mono">SCROLL</span>
+    </div>
+  </header>
+
+  <!-- 03. ENERGY BAR -->
+  <div class="energy-bar">
+    <div class="marquee-content">
+      <span class="marquee-item">SIN EXCUSAS · FORJA TU CUERPO · AYACUCHO STRONG · ENTRENA DURO · DESCANSA · VUELVE · FITCLUB · TU META ES POSIBLE · EMPIEZA HOY</span>
+      <span class="marquee-item">SIN EXCUSAS · FORJA TU CUERPO · AYACUCHO STRONG · ENTRENA DURO · DESCANSA · VUELVE · FITCLUB · TU META ES POSIBLE · EMPIEZA HOY</span>
+      <span class="marquee-item">SIN EXCUSAS · FORJA TU CUERPO · AYACUCHO STRONG · ENTRENA DURO · DESCANSA · VUELVE · FITCLUB · TU META ES POSIBLE · EMPIEZA HOY</span>
+    </div>
+  </div>
+
+  <!-- 04. SERVICIOS -->
+  <section class="services-section section-padding" id="servicios">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label font-mono">// SERVICIOS</span>
+        <h2 class="section-title reveal" data-delay="0">TODO LO QUE NECESITAS</h2>
+        <p class="section-subtitle font-outfit reveal" data-delay="100">Un ecosistema completo de entrenamiento bajo un mismo techo en Ayacucho.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" data-delay="0">
+          <img src="https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" class="service-img" loading="lazy" onerror="this.style.background='var(--bg-elevated)'" alt="Musculación">
+          <div class="service-overlay">
+            <i data-lucide="dumbbell" class="service-icon"></i>
+            <h3 class="service-title font-bebas text-primary">Zona de Musculación</h3>
+            <p class="service-desc font-outfit">Más de 200 equipos de última generación para trabajar cada grupo muscular. Pesas libres, máquinas guiadas y zona de peso libre.</p>
+            <a href="#" class="service-link">Ver más →</a>
+          </div>
+        </div>
+        <div class="service-card reveal" data-delay="100">
+          <img src="https://images.pexels.com/photos/1552106/pexels-photo-1552106.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" class="service-img" loading="lazy" onerror="this.style.background='var(--bg-elevated)'" alt="Cardio">
+          <div class="service-overlay">
+            <i data-lucide="activity" class="service-icon"></i>
+            <h3 class="service-title font-bebas text-primary">Cardio y Resistencia</h3>
+            <p class="service-desc font-outfit">Cintas, elípticas, bicicletas y rowers con monitores de frecuencia cardíaca. Quema calorías de forma efectiva y divertida.</p>
+            <a href="#" class="service-link">Ver más →</a>
+          </div>
+        </div>
+        <div class="service-card reveal" data-delay="200">
+          <img src="https://images.pexels.com/photos/3823039/pexels-photo-3823039.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" class="service-img" loading="lazy" onerror="this.style.background='var(--bg-elevated)'" alt="Clases">
+          <div class="service-overlay">
+            <i data-lucide="users" class="service-icon"></i>
+            <h3 class="service-title font-bebas text-primary">Clases Grupales</h3>
+            <p class="service-desc font-outfit">Más de 20 clases semanales: Zumba, Spinning, Body Pump, HIIT, Funcional y más. Con instructores certificados que te motivan cada día.</p>
+            <a href="#" class="service-link">Ver más →</a>
+          </div>
+        </div>
+        <div class="service-card reveal" data-delay="300">
+          <img src="https://images.pexels.com/photos/4162449/pexels-photo-4162449.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop" class="service-img" loading="lazy" onerror="this.style.background='var(--bg-elevated)'" alt="Personal">
+          <div class="service-overlay">
+            <i data-lucide="user-check" class="service-icon"></i>
+            <h3 class="service-title font-bebas text-primary">Entrenamiento Personal</h3>
+            <p class="service-desc font-outfit">Alcanza tus metas más rápido con un plan 100% personalizado. Nuestros coaches te guían, corrigen y motivan en cada sesión.</p>
+            <a href="#" class="service-link">Ver más →</a>
+          </div>
+        </div>
+        <div class="service-card reveal" data-delay="400">
+          <img src="https://images.pexels.com/photos/4162582/pexels-photo-4162582.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" class="service-img" loading="lazy" onerror="this.style.background='var(--bg-elevated)'" alt="Crossfit">
+          <div class="service-overlay">
+            <i data-lucide="zap" class="service-icon"></i>
+            <h3 class="service-title font-bebas text-primary">Zona Funcional / CrossFit</h3>
+            <p class="service-desc font-outfit">Cuerdas, cajas, kettlebells, barras y más. Entrena movimientos funcionales que transforman tu cuerpo y mejoran tu rendimiento.</p>
+            <a href="#" class="service-link">Ver más →</a>
+          </div>
+        </div>
+        <div class="service-card reveal" data-delay="500">
+          <img src="https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" class="service-img" loading="lazy" onerror="this.style.background='var(--bg-elevated)'" alt="Nutrición">
+          <div class="service-overlay">
+            <i data-lucide="heart" class="service-icon"></i>
+            <h3 class="service-title font-bebas text-primary">Asesoría Nutricional</h3>
+            <p class="service-desc font-outfit">El 80% de tus resultados depende de lo que comes. Nuestro nutricionista te diseña un plan alimenticio a tu medida y objetivos.</p>
+            <a href="#" class="service-link">Ver más →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. STATS -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal" data-delay="0">
+          <i data-lucide="users" class="stat-icon" width="32" height="32"></i>
+          <div class="stat-number-wrapper">
+            <span class="stat-number" data-target="500">0</span>
+            <span class="stat-plus">+</span>
+          </div>
+          <div class="stat-label">Miembros activos</div>
+          <div class="stat-separator"></div>
+        </div>
+        <div class="stat-item reveal" data-delay="100">
+          <i data-lucide="award" class="stat-icon" width="32" height="32"></i>
+          <div class="stat-number-wrapper">
+            <span class="stat-number" data-target="8">0</span>
+            <span class="stat-plus">+</span>
+          </div>
+          <div class="stat-label">Entrenadores cert.</div>
+          <div class="stat-separator"></div>
+        </div>
+        <div class="stat-item reveal" data-delay="200">
+          <i data-lucide="calendar" class="stat-icon" width="32" height="32"></i>
+          <div class="stat-number-wrapper">
+            <span class="stat-number" data-target="20">0</span>
+            <span class="stat-plus">+</span>
+          </div>
+          <div class="stat-label">Clases semanales</div>
+          <div class="stat-separator"></div>
+        </div>
+        <div class="stat-item reveal" data-delay="300">
+          <i data-lucide="map-pin" class="stat-icon" width="32" height="32"></i>
+          <div class="stat-number-wrapper">
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-plus">+</span>
+          </div>
+          <div class="stat-label">Años en Ayacucho</div>
+          <div class="stat-separator"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. MEMBRESÍAS -->
+  <section class="plans-section section-padding" id="membresias">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label font-mono">// MEMBRESÍAS</span>
+        <h2 class="section-title">ELIGE TU PLAN</h2>
+        <p class="section-subtitle font-outfit">Sin contratos forzosos. Empieza cuando quieras, cancela cuando quieras.</p>
+      </div>
+
+      <div class="billing-toggle reveal" data-delay="100">
+        <span class="toggle-label active" id="labelMonthly">MENSUAL</span>
+        <div class="toggle-switch-wrapper" id="billingToggle">
+          <div class="toggle-switch-thumb"></div>
+        </div>
+        <span class="toggle-label" id="labelYearly">ANUAL</span>
+        <span class="yearly-badge font-mono">Ahorra 20%</span>
+      </div>
+
+      <div class="plans-grid">
+        <div class="plan-card reveal" data-delay="100">
+          <div class="plan-badge font-mono">PARA EMPEZAR</div>
+          <h3 class="plan-name font-bebas text-primary">BÁSICO</h3>
+          <div class="plan-price-wrapper font-bebas">
+            <div class="plan-price monthly">S/. 79<span>/mes</span></div>
+            <div class="plan-price yearly hidden">S/. 63<span>/mes</span></div>
+          </div>
+          <div class="plan-line"></div>
+          <ul class="plan-features font-outfit">
+            <li><i data-lucide="check"></i> Acceso zona de musculación</li>
+            <li><i data-lucide="check"></i> Acceso zona de cardio</li>
+            <li><i data-lucide="check"></i> Casilleros incluidos</li>
+            <li><i data-lucide="check"></i> App de seguimiento FITCLUB</li>
+            <li class="disabled"><i data-lucide="x"></i> Clases grupales</li>
+            <li class="disabled"><i data-lucide="x"></i> Entrenamiento personal</li>
+            <li class="disabled"><i data-lucide="x"></i> Asesoría nutricional</li>
+          </ul>
+          <div class="plan-btn-wrapper">
+            <a href="#contacto" class="btn btn-outline-red ripple-fx">Elegir plan</a>
+          </div>
+        </div>
+
+        <div class="plan-card pro reveal" data-delay="200">
+          <div class="plan-badge">⚡ MÁS POPULAR</div>
+          <h3 class="plan-name font-bebas text-primary">PRO</h3>
+          <div class="plan-price-wrapper font-bebas">
+            <div class="plan-price monthly">S/. 119<span>/mes</span></div>
+            <div class="plan-price yearly hidden">S/. 95<span>/mes</span></div>
+          </div>
+          <div class="plan-line"></div>
+          <ul class="plan-features font-outfit">
+            <li><i data-lucide="check"></i> Todo lo del plan Básico</li>
+            <li><i data-lucide="check"></i> Acceso ilimitado a clases</li>
+            <li><i data-lucide="check"></i> 2 sesiones de personal/mes</li>
+            <li><i data-lucide="check"></i> Evaluación física inicial</li>
+            <li><i data-lucide="check"></i> Descuentos en tienda</li>
+            <li class="disabled"><i data-lucide="x"></i> Asesoría nutricional</li>
+          </ul>
+          <div class="plan-btn-wrapper">
+            <a href="#contacto" class="btn btn-primary ripple-fx">Elegir plan</a>
+          </div>
+        </div>
+
+        <div class="plan-card elite reveal" data-delay="300">
+          <div class="plan-badge font-mono">TODO INCLUIDO</div>
+          <h3 class="plan-name font-bebas text-primary">ÉLITE</h3>
+          <div class="plan-price-wrapper font-bebas">
+            <div class="plan-price monthly">S/. 179<span>/mes</span></div>
+            <div class="plan-price yearly hidden">S/. 143<span>/mes</span></div>
+          </div>
+          <div class="plan-line"></div>
+          <ul class="plan-features font-outfit">
+            <li><i data-lucide="check"></i> Todo lo del plan Pro</li>
+            <li><i data-lucide="check"></i> Entrenamiento personal ilim.</li>
+            <li><i data-lucide="check"></i> Asesoría nutricional mensual</li>
+            <li><i data-lucide="check"></i> Acceso 24/7 con tarjeta digital</li>
+            <li><i data-lucide="check"></i> Sesión de masajes 1x/mes</li>
+            <li><i data-lucide="check"></i> Invitado gratis 2x/mes</li>
+          </ul>
+          <div class="plan-btn-wrapper">
+            <a href="#contacto" class="btn btn-secondary ripple-fx" style="border-color:white;">Elegir plan</a>
+          </div>
+        </div>
+      </div>
+      <p class="plan-note font-mono text-muted">* Inscripción única S/. 30 · Incluye evaluación física y tarjeta de acceso</p>
+    </div>
+  </section>
+
+  <!-- 07. ENTRENADORES -->
+  <section class="trainers-section section-padding" id="entrenadores">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label font-mono">// TEAM FITCLUB</span>
+        <h2 class="section-title">EL EQUIPO QUE TE LLEVA AL LÍMITE</h2>
+        <p class="section-subtitle font-outfit">Certificados, apasionados y comprometidos con tus resultados.</p>
+      </div>
+      <div class="trainers-grid">
+        <div class="trainer-card reveal" data-delay="0">
+          <div class="trainer-img-wrapper">
+            <img src="https://images.pexels.com/photos/1431282/pexels-photo-1431282.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Carlos" class="trainer-img" loading="lazy" onerror="this.style.background='var(--bg-elevated)'">
+            <div class="trainer-overlay">
+              <a href="#" class="trainer-social"><i data-lucide="instagram"></i></a>
+              <a href="#" class="trainer-social"><i data-lucide="facebook"></i></a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3 class="trainer-name font-bebas">Prof. Carlos Quispe</h3>
+            <span class="trainer-spec font-mono">MUSCULACIÓN</span>
+            <p class="trainer-cert font-outfit">IFBB Perú · 5 años de experiencia</p>
+            <p class="trainer-quote">"La fuerza no viene del cuerpo, viene de la mente."</p>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal" data-delay="100">
+          <div class="trainer-img-wrapper">
+            <img src="https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&w=400&h=400&fit=crop" alt="María" class="trainer-img" loading="lazy" onerror="this.style.background='var(--bg-elevated)'">
+            <div class="trainer-overlay">
+              <a href="#" class="trainer-social"><i data-lucide="instagram"></i></a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3 class="trainer-name font-bebas">Lic. María Huamán</h3>
+            <span class="trainer-spec font-mono">CLASES GRUPALES</span>
+            <p class="trainer-cert font-outfit">Zumba Instructor Network · 4 años</p>
+            <p class="trainer-quote">"Cada clase es una fiesta. Ven y baila conmigo."</p>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal" data-delay="200">
+          <div class="trainer-img-wrapper">
+            <img src="https://images.pexels.com/photos/4162582/pexels-photo-4162582.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Jorge" class="trainer-img" loading="lazy" onerror="this.style.background='var(--bg-elevated)'">
+            <div class="trainer-overlay">
+              <a href="#" class="trainer-social"><i data-lucide="instagram"></i></a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3 class="trainer-name font-bebas">Prof. Jorge Ccente</h3>
+            <span class="trainer-spec font-mono">CROSSFIT</span>
+            <p class="trainer-cert font-outfit">CrossFit Level 2 · 3 años</p>
+            <p class="trainer-quote">"El dolor de hoy es el resultado de mañana."</p>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal" data-delay="300">
+          <div class="trainer-img-wrapper">
+            <img src="https://images.pexels.com/photos/3823039/pexels-photo-3823039.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Ana" class="trainer-img" loading="lazy" onerror="this.style.background='var(--bg-elevated)'">
+            <div class="trainer-overlay">
+              <a href="#" class="trainer-social"><i data-lucide="instagram"></i></a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3 class="trainer-name font-bebas">Lic. Ana Palomino</h3>
+            <span class="trainer-spec font-mono">NUTRICIÓN</span>
+            <p class="trainer-cert font-outfit">Nutricionista UNSCH</p>
+            <p class="trainer-quote">"Tu cuerpo es el reflejo de lo que comes."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08. HORARIOS -->
+  <section class="schedule-section section-padding" id="horarios">
+    <div class="container">
+      <div class="text-center reveal">
+        <h2 class="section-title">HORARIO SEMANAL</h2>
+        <p class="section-subtitle font-outfit">Más de 20 clases cada semana. Encuentra la que mejor se adapta a ti.</p>
+      </div>
+
+      <div class="schedule-tabs reveal" data-delay="100">
+        <button class="schedule-tab active" data-target="day-lun">Lun</button>
+        <button class="schedule-tab" data-target="day-mar">Mar</button>
+        <button class="schedule-tab" data-target="day-mie">Mié</button>
+        <button class="schedule-tab" data-target="day-jue">Jue</button>
+        <button class="schedule-tab" data-target="day-vie">Vie</button>
+        <button class="schedule-tab" data-target="day-sab">Sáb</button>
+        <button class="schedule-tab" data-target="day-dom">Dom</button>
+      </div>
+
+      <div class="schedule-content reveal" data-delay="200">
+        <!-- LUNES -->
+        <div class="schedule-day active" id="day-lun">
+          <div class="class-row">
+            <div class="class-time">06:00 — 07:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">Body Pump</div>
+              <div class="class-instructor">Prof. Carlos</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 15 lugares</span>
+              <span class="class-status available font-mono">Disponible</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn ripple-fx">Reservar</a>
+          </div>
+          <div class="class-row">
+            <div class="class-time">07:00 — 08:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">Spinning</div>
+              <div class="class-instructor">Lic. María</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 20 lugares</span>
+              <span class="class-status available font-mono">Disponible</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn ripple-fx">Reservar</a>
+          </div>
+          <div class="class-row">
+            <div class="class-time">09:00 — 10:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">Zumba</div>
+              <div class="class-instructor">Lic. María</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 25 lugares</span>
+              <span class="class-status full font-mono">Lleno</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn" style="opacity:0.5; cursor:not-allowed;">Reservar</a>
+          </div>
+          <div class="class-row">
+            <div class="class-time">12:00 — 13:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">HIIT</div>
+              <div class="class-instructor">Prof. Jorge</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">45 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 12 lugares</span>
+              <span class="class-status available font-mono">Disponible</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn ripple-fx">Reservar</a>
+          </div>
+          <div class="class-row">
+            <div class="class-time">17:00 — 18:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">Funcional</div>
+              <div class="class-instructor">Prof. Jorge</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 15 lugares</span>
+              <span class="class-status available font-mono">Disponible</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn ripple-fx">Reservar</a>
+          </div>
+        </div>
+
+        <!-- MARTES -->
+        <div class="schedule-day" id="day-mar" style="display:none;">
+          <div class="class-row">
+            <div class="class-time">07:00 — 08:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">HIIT</div>
+              <div class="class-instructor">Prof. Jorge</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 15 lugares</span>
+              <span class="class-status available font-mono">Disponible</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn ripple-fx">Reservar</a>
+          </div>
+          <div class="class-row">
+            <div class="class-time">18:00 — 19:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">Body Pump</div>
+              <div class="class-instructor">Prof. Carlos</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 20 lugares</span>
+              <span class="class-status available font-mono">Disponible</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn ripple-fx">Reservar</a>
+          </div>
+        </div>
+
+        <!-- MIERCOLES (Placeholder) -->
+        <div class="schedule-day" id="day-mie" style="display:none;">
+          <div class="class-row">
+            <div class="class-time">06:00 — 07:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">Zumba</div>
+              <div class="class-instructor">Lic. María</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 25 lugares</span>
+              <span class="class-status available font-mono">Disponible</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn ripple-fx">Reservar</a>
+          </div>
+        </div>
+
+        <!-- JUEVES (Placeholder) -->
+        <div class="schedule-day" id="day-jue" style="display:none;">
+          <div class="class-row">
+            <div class="class-time">19:00 — 20:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">Spinning</div>
+              <div class="class-instructor">Prof. Carlos</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 20 lugares</span>
+              <span class="class-status available font-mono">Disponible</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn ripple-fx">Reservar</a>
+          </div>
+        </div>
+        
+        <!-- VIERNES (Placeholder) -->
+        <div class="schedule-day" id="day-vie" style="display:none;">
+          <div class="class-row">
+            <div class="class-time">17:00 — 18:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">Funcional</div>
+              <div class="class-instructor">Prof. Jorge</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 15 lugares</span>
+              <span class="class-status available font-mono">Disponible</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn ripple-fx">Reservar</a>
+          </div>
+        </div>
+        
+        <!-- SABADO (Placeholder) -->
+        <div class="schedule-day" id="day-sab" style="display:none;">
+          <div class="class-row">
+            <div class="class-time">10:00 — 11:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">Body Pump Especial</div>
+              <div class="class-instructor">Prof. Carlos</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 30 lugares</span>
+              <span class="class-status available font-mono">Disponible</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn ripple-fx">Reservar</a>
+          </div>
+        </div>
+
+        <!-- DOMINGO (Placeholder) -->
+        <div class="schedule-day" id="day-dom" style="display:none;">
+          <div class="class-row">
+            <div class="class-time">09:00 — 10:00</div>
+            <div class="class-info-main">
+              <div class="class-name font-outfit">Zumba Masterclass</div>
+              <div class="class-instructor">Lic. María</div>
+            </div>
+            <div class="class-meta">
+              <span class="class-pill font-mono">60 min</span>
+              <span class="class-capacity font-outfit"><i data-lucide="users"></i> 40 lugares</span>
+              <span class="class-status full font-mono">Lleno</span>
+            </div>
+            <a href="#contacto" class="btn btn-outline-red class-btn" style="opacity:0.5; cursor:not-allowed;">Reservar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09. TRANSFORMACIONES -->
+  <section class="transform-section section-padding">
+    <div class="container">
+      <div class="text-center reveal">
+        <h2 class="section-title">RESULTADOS REALES</h2>
+        <p class="section-subtitle font-outfit">Miembros de FITCLUB Ayacucho que transformaron su cuerpo con constancia.</p>
+      </div>
+
+      <div class="slider-container reveal" data-delay="100">
+        <div class="slider-track" id="sliderTrack">
+          <!-- Slide 1 -->
+          <div class="transform-card">
+            <div class="transform-imgs">
+              <div class="transform-img-box">
+                <span class="transform-badge before">ANTES</span>
+                <img src="https://images.pexels.com/photos/1552248/pexels-photo-1552248.jpeg?auto=compress&w=400&h=500&fit=crop" loading="lazy" alt="Antes">
+              </div>
+              <div class="transform-img-box">
+                <span class="transform-badge after">DESPUÉS</span>
+                <img src="https://images.pexels.com/photos/1229356/pexels-photo-1229356.jpeg?auto=compress&w=400&h=500&fit=crop" loading="lazy" alt="Después">
+              </div>
+            </div>
+            <div class="transform-info">
+              <div class="transform-meta">Roberto M. · 4 meses · Plan Pro</div>
+              <div class="transform-result">−15 kg · +8 kg músculo</div>
+              <p class="transform-quote font-outfit">"FITCLUB cambió mi vida. Los entrenadores son increíbles y la comunidad te mantiene motivado."</p>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="transform-card">
+            <div class="transform-imgs">
+              <div class="transform-img-box">
+                <span class="transform-badge before">ANTES</span>
+                <img src="https://images.pexels.com/photos/3752834/pexels-photo-3752834.jpeg?auto=compress&w=400&h=500&fit=crop" loading="lazy" alt="Antes">
+              </div>
+              <div class="transform-img-box">
+                <span class="transform-badge after">DESPUÉS</span>
+                <img src="https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&w=400&h=500&fit=crop" loading="lazy" alt="Después">
+              </div>
+            </div>
+            <div class="transform-info">
+              <div class="transform-meta">Carla T. · 6 meses · Plan Básico</div>
+              <div class="transform-result">−12 kg · Mejor resistencia</div>
+              <p class="transform-quote font-outfit">"Empecé en cero y ahora no puedo faltar. Las clases de spinning son lo máximo."</p>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="transform-card">
+            <div class="transform-imgs">
+              <div class="transform-img-box">
+                <span class="transform-badge before">ANTES</span>
+                <img src="https://images.pexels.com/photos/4720236/pexels-photo-4720236.jpeg?auto=compress&w=400&h=500&fit=crop" loading="lazy" alt="Antes">
+              </div>
+              <div class="transform-img-box">
+                <span class="transform-badge after">DESPUÉS</span>
+                <img src="https://images.pexels.com/photos/4162582/pexels-photo-4162582.jpeg?auto=compress&w=400&h=500&fit=crop" loading="lazy" alt="Después">
+              </div>
+            </div>
+            <div class="transform-info">
+              <div class="transform-meta">Luis Q. · 8 meses · Plan Élite</div>
+              <div class="transform-result">+10 kg músculo magro</div>
+              <p class="transform-quote font-outfit">"El seguimiento de nutrición y el área de pesas súper completa me ayudaron a subir a otro nivel."</p>
+            </div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="transform-card">
+            <div class="transform-imgs">
+              <div class="transform-img-box">
+                <span class="transform-badge before">ANTES</span>
+                <img src="https://images.pexels.com/photos/3823039/pexels-photo-3823039.jpeg?auto=compress&w=400&h=500&fit=crop" loading="lazy" alt="Antes">
+              </div>
+              <div class="transform-img-box">
+                <span class="transform-badge after">DESPUÉS</span>
+                <img src="https://images.pexels.com/photos/4162449/pexels-photo-4162449.jpeg?auto=compress&w=400&h=500&fit=crop" loading="lazy" alt="Después">
+              </div>
+            </div>
+            <div class="transform-info">
+              <div class="transform-meta">Mariano V. · 5 meses · Plan Pro</div>
+              <div class="transform-result">−8 kg grasa · Físico atlético</div>
+              <p class="transform-quote font-outfit">"El ambiente de FITCLUB es insuperable. Forjar mi mejor versión aquí fue la mejor decisión."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="slider-controls reveal" data-delay="150">
+        <button class="slider-btn" id="sliderPrev"><i data-lucide="chevron-left"></i></button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn" id="sliderNext"><i data-lucide="chevron-right"></i></button>
+      </div>
+      
+      <div class="text-center mt-60 reveal" style="margin-top: 60px;" data-delay="200">
+        <p class="font-outfit mb-4" style="margin-bottom: 16px;">¿Listo para tu transformación?</p>
+        <a href="#membresias" class="btn btn-primary ripple-fx">Empieza hoy gratis →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. TESTIMONIOS -->
+  <section class="testimonials-section section-padding">
+    <div class="container text-center reveal">
+      <div class="ratings-badge">
+        ⭐ 4.9/5 · Basado en +200 reseñas de Google
+      </div>
+      <h2 class="section-title">LO QUE DICE NUESTRA COMUNIDAD</h2>
+    </div>
+    <div class="container">
+      <div class="testi-grid">
+        <div class="testi-card reveal" data-delay="0">
+          <span class="testi-quote-icon">"</span>
+          <p class="testi-text font-outfit">"Llevo 6 meses en FITCLUB y ya no reconozco mi cuerpo. Bajé 12 kilos y gané músculo. Los profesores siempre te empujan a dar lo mejor."</p>
+          <div class="testi-sep"></div>
+          <div class="testi-author">
+            <div class="testi-author-info">
+              <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&w=100&h=100&fit=crop" alt="Avatar" class="testi-avatar">
+              <div>
+                <div class="testi-name">Juan Carlos M.</div>
+                <div class="testi-plan">Plan Pro</div>
+              </div>
+            </div>
+            <div class="testi-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal" data-delay="100">
+          <span class="testi-quote-icon">"</span>
+          <p class="testi-text font-outfit">"Las máquinas son de primer nivel y el lugar siempre está impecable. El ambiente en las clases grupales es pura energía."</p>
+          <div class="testi-sep"></div>
+          <div class="testi-author">
+            <div class="testi-author-info">
+              <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&w=100&h=100&fit=crop" alt="Avatar" class="testi-avatar">
+              <div>
+                <div class="testi-name">Daniela R.</div>
+                <div class="testi-plan">Plan Élite</div>
+              </div>
+            </div>
+            <div class="testi-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal" data-delay="200">
+          <span class="testi-quote-icon">"</span>
+          <p class="testi-text font-outfit">"Excelente servicio, el mejor gym de Ayacucho por lejos. El plan mensual está a súper buen precio para todo lo que ofrecen."</p>
+          <div class="testi-sep"></div>
+          <div class="testi-author">
+            <div class="testi-author-info">
+              <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&w=100&h=100&fit=crop" alt="Avatar" class="testi-avatar">
+              <div>
+                <div class="testi-name">Pedro S.</div>
+                <div class="testi-plan">Plan Básico</div>
+              </div>
+            </div>
+            <div class="testi-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. GALERÍA -->
+  <section class="gallery-section section-padding">
+    <div class="container">
+      <div class="text-center reveal">
+        <h2 class="section-title">NUESTRAS INSTALACIONES</h2>
+        <p class="section-subtitle font-outfit">Equipos de última generación en el corazón de Ayacucho.</p>
+      </div>
+      <div class="masonry-grid reveal" data-delay="100">
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg?auto=compress&w=600&fit=crop" loading="lazy" alt="Gym">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1552249/pexels-photo-1552249.jpeg?auto=compress&w=600&fit=crop" loading="lazy" alt="Gym">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/3823039/pexels-photo-3823039.jpeg?auto=compress&w=600&fit=crop" loading="lazy" alt="Gym">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1552106/pexels-photo-1552106.jpeg?auto=compress&w=600&fit=crop" loading="lazy" alt="Gym">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/4162449/pexels-photo-4162449.jpeg?auto=compress&w=600&fit=crop" loading="lazy" alt="Gym">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/2204196/pexels-photo-2204196.jpeg?auto=compress&w=600&fit=crop" loading="lazy" alt="Gym">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/4162582/pexels-photo-4162582.jpeg?auto=compress&w=600&fit=crop" loading="lazy" alt="Gym">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/2827400/pexels-photo-2827400.jpeg?auto=compress&w=600&fit=crop" loading="lazy" alt="Gym">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose"><i data-lucide="x" width="32" height="32"></i></button>
+    <button class="lightbox-prev" id="lightboxPrev"><i data-lucide="chevron-left" width="48" height="48"></i></button>
+    <div class="lightbox-content">
+      <img src="" alt="Fullscreen" class="lightbox-img" id="lightboxImg">
+    </div>
+    <button class="lightbox-next" id="lightboxNext"><i data-lucide="chevron-right" width="48" height="48"></i></button>
+  </div>
+
+  <!-- 12. APP FITCLUB -->
+  <section class="app-section">
+    <div class="container app-container">
+      <div class="app-mockup-wrapper reveal" data-delay="0">
+        <div class="app-mockup">
+          <div class="app-screen">
+            <h3 class="font-bebas text-primary" style="font-size: 24px;">HOLA, JUAN. <span style="color:var(--accent-red)">⚡</span></h3>
+            <div class="app-card">
+              <div class="app-card-title">PROGRESO SEMANAL</div>
+              <div class="app-graph">
+                <div class="app-bar" style="height: 40%"></div>
+                <div class="app-bar" style="height: 60%"></div>
+                <div class="app-bar" style="height: 30%"></div>
+                <div class="app-bar" style="height: 90%; background: var(--text-primary)"></div>
+                <div class="app-bar" style="height: 0%"></div>
+                <div class="app-bar" style="height: 0%"></div>
+                <div class="app-bar" style="height: 0%"></div>
+              </div>
+            </div>
+            <div class="app-card" style="margin-top: 16px;">
+              <div class="app-card-title">SIGUIENTE CLASE</div>
+              <div style="font-family:'DM Mono', monospace; color:var(--accent-red); font-size: 14px;">18:00 - Body Pump</div>
+              <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Prof. Carlos Quispe</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal" data-delay="200">
+        <span class="section-label font-mono">// APP FITCLUB</span>
+        <h2 class="section-title">ENTRENA INTELIGENTE</h2>
+        <p class="font-outfit text-secondary" style="font-size: 18px; line-height: 1.6;">Lleva tu progreso siempre contigo. Registra tus entrenamientos, mide tu avance y conéctate con tu entrenador desde tu celular.</p>
+        
+        <ul class="app-feat-list font-outfit">
+          <li><i data-lucide="activity"></i> Registro de entrenamientos en tiempo real</li>
+          <li><i data-lucide="bar-chart-2"></i> Gráficas de progreso semanal y mensual</li>
+          <li><i data-lucide="calendar-check"></i> Reserva de clases grupales desde la app</li>
+          <li><i data-lucide="message-circle"></i> Chat directo con tu entrenador personal</li>
+        </ul>
+        
+        <div class="app-store-btns">
+          <a href="#" class="btn btn-secondary ripple-fx"><i data-lucide="smartphone"></i> iOS</a>
+          <a href="#" class="btn btn-secondary ripple-fx"><i data-lucide="smartphone"></i> Android</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. FAQ -->
+  <section class="faq-section section-padding">
+    <div class="container faq-container">
+      <div class="faq-header reveal" data-delay="0">
+        <h2 class="font-bebas text-primary" style="font-size: clamp(48px, 6vw, 72px)">¿TIENES<br>PREGUNTAS?</h2>
+        <p class="font-outfit text-secondary mb-32" style="margin-bottom: 32px">Aquí tienes las respuestas a las preguntas más frecuentes de nuestra comunidad.</p>
+        <a href="#contacto" class="btn btn-outline-red ripple-fx">Escríbenos al WhatsApp</a>
+      </div>
+      <div class="faq-accordion reveal" data-delay="100">
+        <div class="faq-item active">
+          <div class="faq-question font-outfit">¿Puedo probar el gym antes de inscribirme? <i data-lucide="chevron-down"></i></div>
+          <div class="faq-answer">Sí, ofrecemos una primera clase de prueba totalmente gratis para que conozcas nuestras instalaciones, equipos y la energía de FITCLUB. Solo debes registrarte en el formulario de la parte inferior.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question font-outfit">¿Tienen horarios para principiantes absolutos? <i data-lucide="chevron-down"></i></div>
+          <div class="faq-answer">¡Absolutamente! Nuestro equipo de instructores está capacitado para adaptar cualquier rutina o clase grupal a tu nivel de experiencia. Todos empezamos desde cero alguna vez.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question font-outfit">¿Qué incluye la evaluación física inicial? <i data-lucide="chevron-down"></i></div>
+          <div class="faq-answer">La evaluación incluye medición de peso, porcentaje de grasa corporal, masa muscular, IMC y una consulta con uno de nuestros entrenadores para definir tus objetivos y armar tu plan inicial.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question font-outfit">¿Puedo cambiar de plan en cualquier momento? <i data-lucide="chevron-down"></i></div>
+          <div class="faq-answer">Sí, puedes hacer un upgrade de tu plan Básico a Pro o Élite en cualquier momento pagando solo la diferencia proporcional del mes en curso.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question font-outfit">¿Tienen estacionamiento? <i data-lucide="chevron-down"></i></div>
+          <div class="faq-answer">Sí, contamos con estacionamiento privado y seguro para bicicletas, motos y algunos espacios para autos exclusivos para miembros activos.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question font-outfit">¿Aceptan Yape, Plin o tarjeta? <i data-lucide="chevron-down"></i></div>
+          <div class="faq-answer">Sí, aceptamos todos los medios de pago: efectivo, tarjetas de crédito/débito (Visa, Mastercard, Amex), Yape, Plin y transferencias bancarias directas.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question font-outfit">¿Cuál es la edad mínima para inscribirse? <i data-lucide="chevron-down"></i></div>
+          <div class="faq-answer">La edad mínima para inscribirse es de 14 años. Los menores de edad deberán asistir con una autorización firmada por sus padres o apoderados.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question font-outfit">¿Tienen duchas y vestuarios? <i data-lucide="chevron-down"></i></div>
+          <div class="faq-answer">Sí, contamos con amplios vestuarios, duchas con agua caliente todo el día, y casilleros seguros (debes traer tu propio candado) para todos nuestros miembros.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. CONTACTO Y UBICACIÓN -->
+  <section class="contact-section section-padding" id="contacto">
+    <div class="container text-center reveal">
+      <h2 class="section-title">ÚNETE A FITCLUB HOY</h2>
+    </div>
+    <div class="container contact-grid">
+      <div class="contact-left reveal" data-delay="100">
+        <div class="contact-cards">
+          <div class="contact-info-card">
+            <i data-lucide="map-pin"></i>
+            <div class="contact-info-title font-outfit">Jr. Bellido 217, Huamanga</div>
+            <div class="contact-info-sub">A 3 minutos del centro histórico</div>
+          </div>
+          <div class="contact-info-card">
+            <i data-lucide="phone"></i>
+            <div class="contact-info-title font-outfit">+51 987 654 321</div>
+            <div class="contact-info-sub">WhatsApp · 6am–10pm</div>
+          </div>
+          <div class="contact-info-card">
+            <i data-lucide="mail"></i>
+            <div class="contact-info-title font-outfit">info@fitclub.pe</div>
+            <div class="contact-info-sub">Soporte y membresías</div>
+          </div>
+          <div class="contact-info-card">
+            <i data-lucide="clock"></i>
+            <div class="contact-info-title font-outfit">Lun–Sáb: 6am–10pm</div>
+            <div class="contact-info-sub">Dom: 8am–8pm</div>
+          </div>
+        </div>
+        
+        <form class="contact-form" id="contactForm">
+          <h3>Solicita tu primera clase gratis</h3>
+          <div class="form-group">
+            <input type="text" id="name" class="form-control" placeholder="Nombre completo">
+            <div class="form-error" id="errName">Por favor, ingresa tu nombre.</div>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="phone" class="form-control" placeholder="Teléfono o WhatsApp">
+            <div class="form-error" id="errPhone">Por favor, ingresa un teléfono válido.</div>
+          </div>
+          <div class="form-group">
+            <select class="form-control">
+              <option value="" disabled selected>¿Cuál es tu objetivo?</option>
+              <option value="bajar_peso">Bajar de peso</option>
+              <option value="ganar_musculo">Ganar músculo</option>
+              <option value="tonificar">Tonificar</option>
+              <option value="salud">Mejorar salud</option>
+              <option value="rendimiento">Alto rendimiento</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <select class="form-control">
+              <option value="" disabled selected>¿Cómo nos encontraste?</option>
+              <option value="facebook">Facebook</option>
+              <option value="instagram">Instagram</option>
+              <option value="google">Google</option>
+              <option value="recomendacion">Recomendación</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <label class="form-check">
+            <input type="checkbox" id="consent">
+            <span>Acepto recibir información de FITCLUB</span>
+          </label>
+          <div class="form-error" id="errConsent" style="margin-top: -16px; margin-bottom: 16px;">Debes aceptar para continuar.</div>
+          <button type="submit" class="btn btn-primary form-submit ripple-fx">QUIERO MI CLASE GRATIS →</button>
+          <div class="form-success" id="formSuccess">¡Listo! Te contactaremos hoy mismo. 💪</div>
+        </form>
+      </div>
+      
+      <div class="map-container reveal" data-delay="300">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.219876543210!2d-74.22360508469!3d-13.15878599077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9113992eb6e5b3d7%3A0xb5f0a95a2c3d1e2f!2sJr.%20Bellido%2C%20Ayacucho!5e0!3m2!1ses-419!2spe!4v1700000000001!5m2!1ses-419!2spe" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15. CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-overlay"></div>
+    <div class="container cta-content reveal" data-delay="0">
+      <h2 class="font-bebas text-primary">TU PRIMERA CLASE ES GRATIS</h2>
+      <p class="font-outfit">Sin contratos. Sin excusas. Solo ven y compruébalo tú mismo.</p>
+      <a href="#contacto" class="btn btn-white ripple-fx">RECLAMAR MI CLASE GRATIS →</a>
+      <span class="cta-sub">📱 O escríbenos al WhatsApp ahora mismo</span>
+    </div>
+  </section>
+
+  <!-- 16. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo font-bebas">FITCLUB<i data-lucide="zap"></i></a>
+          <p class="footer-desc font-outfit">El gimnasio más completo de Ayacucho. Forjando cuerpos y mentes desde 2021.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn"><i data-lucide="facebook"></i></a>
+            <a href="#" class="social-btn"><i data-lucide="instagram"></i></a>
+            <a href="#" class="social-btn"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+            <a href="#" class="social-btn"><i data-lucide="youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-nav">
+          <h4>Explorar</h4>
+          <ul class="footer-links font-outfit">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#membresias">Membresías</a></li>
+            <li><a href="#entrenadores">Entrenadores</a></li>
+            <li><a href="#horarios">Horarios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-services">
+          <h4>Servicios</h4>
+          <ul class="footer-links font-outfit">
+            <li><a href="#servicios">Musculación</a></li>
+            <li><a href="#servicios">Cardio y Resistencia</a></li>
+            <li><a href="#servicios">Clases Grupales</a></li>
+            <li><a href="#servicios">Entrenamiento Personal</a></li>
+            <li><a href="#servicios">CrossFit</a></li>
+            <li><a href="#servicios">Nutrición</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact">
+          <h4>Contáctanos</h4>
+          <ul class="footer-info font-outfit">
+            <li><i data-lucide="map-pin"></i> Jr. Bellido 217, Ayacucho</li>
+            <li><i data-lucide="phone"></i> +51 987 654 321</li>
+            <li><i data-lucide="clock"></i> Lun–Dom: 6am–10pm</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&#169; 2024 FITCLUB Gym · Ayacucho, Perú ⚡ Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Elements -->
+  <a href="#contacto" class="fab-whatsapp" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  
+  <a href="#" class="fab-up" id="fabUp" aria-label="Volver arriba">
+    <i data-lucide="chevron-up"></i>
+  </a>
+
+  <!-- Script for icons so everything below loads cleanly -->
+  <script src="script.js" defer></script>
+</body>
+</html>
